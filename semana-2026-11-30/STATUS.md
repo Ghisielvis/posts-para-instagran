@@ -1,6 +1,6 @@
 # Semana 2026-11-30
 
-AGUARDANDO APROVAÇÃO
+APROVADO - publicar quarta e sábado
 
-- Post 1: Plano Diretor de Francisco Beltrão (7 slides) — proposta: sábado 05/12/2026 às 18h
-- Post 2: Juros, preços e financiamento (7 slides) — proposta: quarta 09/12/2026 às 18h
+- Post 1 (Plano Diretor de Francisco Beltrão): sábado 05/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ — situação: AGUARDANDO PUBLICAÇÃO
+- Post 2 (Juros, preços e financiamento): quarta 09/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ — situação: AGUARDANDO PUBLICAÇÃO
