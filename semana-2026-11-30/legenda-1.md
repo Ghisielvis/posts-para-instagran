@@ -6,7 +6,7 @@ A revisão do Plano Diretor e do Plano de Mobilidade Urbana está em consulta p�
 
 O Plano Diretor define as diretrizes de desenvolvimento do município para os próximos anos. Ele orienta como a cidade cresce e como as pessoas circulam por ela. Para quem tem, quer comprar ou quer vender imóvel, acompanhar esse debate faz diferença.
 
-📍 Como participar: pela plataforma digital ou presencialmente. Material impresso no IPPUB (Rua Mato Grosso, 56) e nos Poupatempos da Cidade Norte e do São Miguel. Site da consulta: pbeltrao.sites.ufsc.br/consulta-publica
+📍 Como participar: pela plataforma digital ou presencialmente. Material impresso no IPPUB (Rua Mato Grosso, 56) e nos Poupatempos da Cidade Norte e do São Miguel. Minuta do novo Plano Diretor e mapas: https://pbeltrao.sites.ufsc.br/consulta-publica/
 
 📊 Enquanto isso, o setor segue em movimento: são 996 obras ativas registradas no Cadastro Nacional de Obras (set/2026), cerca de 71% residenciais. Registro ativo não significa, necessariamente, canteiro em andamento.
 
