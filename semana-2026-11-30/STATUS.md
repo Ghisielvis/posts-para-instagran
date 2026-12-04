@@ -2,5 +2,5 @@
 
 APROVADO - publicar quarta e sábado
 
-- Post 1 (Plano Diretor de Francisco Beltrão): sábado 05/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ — situação: AGUARDANDO PUBLICAÇÃO
+- Post 1 (Plano Diretor de Francisco Beltrão): sexta 04/12/2026 às 11h (Brasília, antecipado a pedido do usuário) — legenda-1.md, post-1/ — situação: AGUARDANDO PUBLICAÇÃO
 - Post 2 (Juros, preços e financiamento): quarta 09/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ — situação: AGUARDANDO PUBLICAÇÃO
