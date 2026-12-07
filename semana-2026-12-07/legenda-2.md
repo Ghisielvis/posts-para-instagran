@@ -1,19 +1,19 @@
-# Post 2 — FipeZap de novembro
+# Post 2 — Compra de imóvel: o que conferir
 
-Os preços dos imóveis seguem subindo, mas em ritmo menor. 📉
+Vai comprar um imóvel? Confira isto antes de fechar. 🔑
 
-Segundo o Índice FipeZap (preços anunciados para venda em 56 cidades):
-📌 Novembro/2026: alta de 0,32% (em outubro, 0,48%).
-📌 Acumulado de janeiro a novembro: 4,87%. Em todo o ano de 2025, a alta foi de 6,52%.
-📌 Aracaju lidera entre as capitais no ano (+13,07%). Curitiba (-0,45%) e Campo Grande (-1,65%) foram as únicas capitais com queda no acumulado.
+📌 Escritura não é registro: só o registro na matrícula, no Registro de Imóveis, transfere a propriedade. Quem não registra não é dono.
+📌 Peça a matrícula atualizada e confira proprietário, área, ônus e averbações (hipoteca, alienação fiduciária, penhora, indisponibilidade).
+📌 Certidões do vendedor: cíveis, fiscais, trabalhistas e protestos. Consulte também a CNIB. Vendedor casado, em regra, precisa da autorização do cônjuge.
+📌 IPTU e condomínio acompanham o imóvel. Confira o habite-se e se a construção está averbada, porque área não averbada dificulta financiamento e venda.
+📌 Ordem na prática: certidões, escritura, ITBI e registro. A escritura pública é obrigatória acima de 30 salários mínimos.
 
-O índice mede preços anunciados, não o valor final das vendas. Com a alta perdendo força, vale ter um preço baseado em avaliação realista para vender e comparar bem antes de comprar.
-
-Quer ajuda para avaliar ou decidir? Me chame no direct. 📩
+Conteúdo informativo, não é consultoria jurídica. Quer ajuda para conferir a documentação do imóvel? Me chame no direct. 📩
 
 Salve e compartilhe! 🔴
 
-#MercadoImobiliário #FipeZap #PreçoDosImóveis #CorretordeImóveis #FranciscoBeltrão #CasaPrópria #InvestimentoImobiliário #Imóveis
+#ComprarImóvel #DocumentaçãoImobiliária #MercadoImobiliário #CorretordeImóveis #FranciscoBeltrão #ImóveisBeltrão #CasaPrópria #Escritura #RegistroDeImóveis
 
 Fontes:
-- Portas, 02/12/2026 (FipeZap novembro/2026) — https://portas.com.br/noticias/preco-de-imoveis-residenciais-volta-a-desacelerar-em-novembro-e-indica-alta-anual-menor-do-que-em-2025-diz-fipezap/
+- LegalBR, "Registro de imóveis: como funciona, passo a passo e custos (2026)", atualizado em 2026 — https://legalbr.com.br/registro-de-imoveis/
+Nota interna: a página não traz percentuais de ITBI, escritura e registro (variam por município e tabela estadual), então não aparecem no post. Sugestão: conferir prazos e o dado de ITBI com o cartório local.
