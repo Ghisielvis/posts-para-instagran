@@ -1,21 +1,27 @@
-# Post 1 — Reforma tributária e imóveis (venda e aluguel)
+# Post 1 — Minha Casa Minha Vida em 2027: verba e juros
 
-Reforma tributária e imóveis: o que muda a partir de 2027? 🏠
+Minha Casa Minha Vida em 2027: quanto dinheiro tem e quais são os juros? 🏠
 
-O que as reportagens especializadas apontam até aqui:
-📌 Vendeu o seu imóvel de vez em quando, como pessoa física? Segundo o Portas, a reforma não altera esse caso. Continuam o ITBI e o imposto de renda sobre o ganho de capital.
-📌 Vendeu mais de 3 imóveis comprados há menos de 5 anos? A pessoa física passa a ser contribuinte de IBS e CBS (LC 214/2025, conforme o Portas).
-📌 Aluguel: quem tem mais de 3 imóveis alugados e renda de aluguel acima de R$ 240 mil por ano vira contribuinte. Quem tem até 3 imóveis e renda abaixo disso fica de fora.
-📌 Calendário: 2026 é ano-teste, a CBS começa em 2027 e o sistema completo chega em 2033.
+📌 Verba: o Conselho Curador do FGTS aprovou R$ 144,5 bilhões para habitação em 2027, o mesmo valor previsto para 2026. Desse total, R$ 125,5 bi são para financiamento de baixa renda e R$ 15 bi para a classe média no MCMV. Há ainda R$ 13 bi em subsídios.
 
-Atenção: alíquotas e detalhes ainda dependem de regulamentação, e os percentuais divulgados são estimativas. Para o seu caso, confirme com um contador.
+📌 Juros por faixa de renda (taxa nominal ao ano, região Sul, onde está o Paraná):
+• Faixa 1 (até R$ 3.200): 4,25% a 5,25%
+• Faixa 2 (até R$ 5.000): 5,00% a 7,00%
+• Faixa 3 (até R$ 9.600): 7,66% a 8,16%
+• Classe média (até R$ 13.000): 10,00%
+Prazo de até 35 anos.
 
-Quer entender o que isso muda para o seu imóvel? Me chame no direct. 📩
+Quem é cotista do FGTS paga menos, e as regiões Norte e Nordeste têm as menores taxas. Famílias com renda de até R$ 5.000 podem ter subsídio.
+
+Atenção: os juros acima são nominais. O custo total inclui seguros e encargos. Confirme as condições atuais na Caixa ou no Banco do Brasil antes de decidir.
+
+Quer ajuda para simular e entender em qual faixa você se encaixa? Me chame no direct. 📩
 
 Salve e compartilhe! 🔴
 
-#ReformaTributária #MercadoImobiliário #ImóveisBeltrão #FranciscoBeltrão #AluguelDeImóveis #VendaDeImóveis #CorretordeImóveis #InvestimentoImobiliário #SudoestedoParaná
+#MinhaCasaMinhaVida #MCMV #FinanciamentoImobiliário #FGTS #CasaPrópria #MercadoImobiliário #FranciscoBeltrão #ImóveisBeltrão #CorretordeImóveis #SudoestedoParaná
 
 Fontes:
-- Portas, "Reforma tributária e imóveis: como IBS e CBS mudam locação, Airbnb e venda", atualizado em 21/10/2026 — https://portas.com.br/reforma-tributaria/reforma-tributaria-imoveis-impactos-aluguel-curta-temporada-compra-venda/
-- Portas, "Reforma tributária e imóveis: o que muda na compra e venda de 2026 a 2033", atualizado em 27/04/2026 — https://portas.com.br/reforma-tributaria/a-reforma-tributaria-na-compra-e-venda-de-imoveis-do-ano-teste-de-2026-ao-sistema-definitivo-em-2033/
+- Ministério das Cidades, MCMV-FGTS (atualizado em 28/10/2026) — https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/habitacao/programa-minha-casa-minha-vida/mcmv-fgts
+- Money Times / Agência Brasil, 30/10/2026 (orçamento FGTS 2027) — https://www.moneytimes.com.br/fgts-mantem-orcamento-de-r-1445-bilhoes-para-habitacao-em-2027-fets/
+- Tribuna do Paraná / Agência Brasil, 29/10/2026 — https://www.tribunapr.com.br/noticias/economia/fgts-libera-r-1445-bilhoes-para-financiamento-de-imoveis-em-2027/
