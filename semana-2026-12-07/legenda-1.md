@@ -19,4 +19,3 @@ Salve e compartilhe! 🔴
 Fontes:
 - Portas, "Reforma tributária e imóveis: como IBS e CBS mudam locação, Airbnb e venda", atualizado em 21/10/2026 — https://portas.com.br/reforma-tributaria/reforma-tributaria-imoveis-impactos-aluguel-curta-temporada-compra-venda/
 - Portas, "Reforma tributária e imóveis: o que muda na compra e venda de 2026 a 2033", atualizado em 27/04/2026 — https://portas.com.br/reforma-tributaria/a-reforma-tributaria-na-compra-e-venda-de-imoveis-do-ano-teste-de-2026-ao-sistema-definitivo-em-2033/
-Nota interna: as duas matérias divergem sobre o critério de R$ 288 mil na venda; por isso esse valor não foi usado. A fonte também cita um decreto mais novo (regras para imóveis na planta, permutas etc.) que não foi lido; vale conferir antes de publicar.

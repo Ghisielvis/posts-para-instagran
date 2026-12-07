@@ -16,4 +16,3 @@ Salve e compartilhe! 🔴
 
 Fontes:
 - LegalBR, "Registro de imóveis: como funciona, passo a passo e custos (2026)", atualizado em 2026 — https://legalbr.com.br/registro-de-imoveis/
-Nota interna: a página não traz percentuais de ITBI, escritura e registro (variam por município e tabela estadual), então não aparecem no post. Sugestão: conferir prazos e o dado de ITBI com o cartório local.
