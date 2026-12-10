@@ -5,6 +5,7 @@ APROVADO - publicar conforme abaixo
 - Post 1 (Minha Casa Minha Vida em 2027: verba e juros): PUBLICADO em 08/12/2026 às 12:50 (Brasília), media_id 18399471358165141 — legenda-1.md, post-1/
 - Post 2 (Compra de imóvel: o que conferir): APROVADO pelo usuário em 08/12/2026 para a próxima postagem programada: sábado 12/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides) — situação: AGUARDANDO PUBLICAÇÃO
 - Post 3 (Reforma tributária e avaliação de imóveis): APROVADO pelo usuário em 10/12/2026 para sexta 11/12/2026 às 12h (Brasília) — legenda-3.md, post-3/ (7 slides) — situação: AGUARDANDO PUBLICAÇÃO
+- Story do Post 3: pedido pelo usuário em 10/12/2026, junto com o carrossel em 11/12 às 12h — story-3.jpg — situação: AGUARDANDO PUBLICAÇÃO
 - Mantido (aprovado pelo usuário em 08/12/2026): Post 2 da semana 2026-11-30 (Juros, preços e financiamento) em quarta 09/12/2026 às 18h (tarefa trig_01QGcwYVWCmqb8fHxRYZWD8o).
 - O tema "reforma tributária" foi descartado (o usuário publicou manualmente).
 
