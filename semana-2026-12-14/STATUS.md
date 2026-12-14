@@ -1,0 +1,14 @@
+# Semana 2026-12-14
+
+AGUARDANDO APROVAÇÃO
+
+- Post 1 (Balanço 2026: juros e preços): proposta quarta 16/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ (7 slides)
+- Post 2 (Venda de imóvel: quando não se paga imposto sobre o lucro): proposta sábado 19/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides)
+
+Na publicação, a legenda é o texto entre o título (#) e a seção "Fontes:".
+
+Notas de checagem (não publicar):
+- Selic 13,75% mantida em 09/12/2026; início de 2026 em 15%; cinco cortes de 0,25 entre março e setembro.
+- FipeZap nov/2026: +0,32% no mês, +5,17% em 12 meses (o informe compara com IPCA-15 de nov.; aqui usado o IPCA oficial de 12 meses, 4,82%, IBGE).
+- Caixa: declaração de 13/11/2026; conferir antes de publicar se houve anúncio de novas taxas. Se houve, ajustar o slide 5 e a legenda do Post 1.
+- Ganho de capital: prazo do DARF e GCAP conferidos apenas por resumo automático da página da Receita.
