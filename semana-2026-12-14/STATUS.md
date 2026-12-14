@@ -2,10 +2,10 @@
 
 APROVADO - publicar conforme abaixo
 
-Aprovado pelo usuário em 14/12/2026, com a ordem invertida.
+Aprovado pelo usuário em 14/12/2026, com a ordem invertida, no novo layout, com publicação também nos stories.
 
-- Post 2 (Venda de imóvel: quando não se paga imposto sobre o lucro): segunda 14/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides) — situação: EM AJUSTE DE LAYOUT, aguardando aprovação do novo visual (não publicar)
-- Post 1 (Balanço 2026: juros e preços): sábado 19/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ (7 slides) — situação: EM AJUSTE DE LAYOUT, aguardando aprovação do novo visual (não publicar)
+- Post 2 (Venda de imóvel: quando não se paga imposto sobre o lucro): segunda 14/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides) + story-2.jpg — situação: AGENDADO
+- Post 1 (Balanço 2026: juros e preços): sábado 19/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ (7 slides) + story-1.jpg — situação: AGENDADO
 
 Na publicação, a legenda é o texto entre o título (#) e a seção "Fontes:".
 
