@@ -1,9 +1,11 @@
 # Semana 2026-12-14
 
-AGUARDANDO APROVAÇÃO
+APROVADO - publicar conforme abaixo
 
-- Post 1 (Balanço 2026: juros e preços): proposta quarta 16/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ (7 slides)
-- Post 2 (Venda de imóvel: quando não se paga imposto sobre o lucro): proposta sábado 19/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides)
+Aprovado pelo usuário em 14/12/2026, com a ordem invertida.
+
+- Post 2 (Venda de imóvel: quando não se paga imposto sobre o lucro): segunda 14/12/2026 às 18h (Brasília) — legenda-2.md, post-2/ (7 slides) — situação: AGENDADO
+- Post 1 (Balanço 2026: juros e preços): sábado 19/12/2026 às 18h (Brasília) — legenda-1.md, post-1/ (7 slides) — situação: AGENDADO
 
 Na publicação, a legenda é o texto entre o título (#) e a seção "Fontes:".
 
