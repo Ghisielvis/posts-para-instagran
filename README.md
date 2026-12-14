@@ -8,3 +8,5 @@ Artes semanais de mercado imobiliário. Pastas por semana: semana-AAAA-MM-DD/
 - Sem logo nem @ da imobiliária e sem telefone. Instagram @ghisielvis em destaque.
 - Rodapé: "Compra | Venda | Avaliação de imóveis", ícone do Instagram, "Corretor de imóveis em Francisco Beltrão".
 - Carrossel 1080x1350 (JPEG). Scripts de referência em modelo/.
+- Regra (14/12/2026): tudo o que for para o feed também vai para os Stories (arte 1080x1920).
+- Para aprovação, enviar os slides separados, um arquivo por slide.
