@@ -14,3 +14,6 @@ Notas de checagem (não publicar):
 - FipeZap nov/2026: +0,32% no mês, +5,17% em 12 meses (o informe compara com IPCA-15 de nov.; aqui usado o IPCA oficial de 12 meses, 4,82%, IBGE).
 - Caixa: declaração de 13/11/2026; conferir antes de publicar se houve anúncio de novas taxas. Se houve, ajustar o slide 5 e a legenda do Post 1.
 - Ganho de capital: prazo do DARF e GCAP conferidos apenas por resumo automático da página da Receita.
+
+## Agradecimento 2026 (pedido do usuário em 15/12/2026)
+AGUARDANDO APROVAÇÃO (data e horário a combinar) — agradecimento/feed.jpg (1080x1350), agradecimento/story.jpg (1080x1920), legenda-agradecimento.md
