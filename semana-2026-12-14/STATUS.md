@@ -16,4 +16,4 @@ Notas de checagem (não publicar):
 - Ganho de capital: prazo do DARF e GCAP conferidos apenas por resumo automático da página da Receita.
 
 ## Agradecimento 2026 (pedido do usuário em 15/12/2026)
-AGUARDANDO APROVAÇÃO (data e horário a combinar) — agradecimento/feed.jpg (1080x1350), agradecimento/story.jpg (1080x1920), legenda-agradecimento.md
+PUBLICADO em 15/12/2026 às 17h (Brasília) a pedido do usuário (feed media_id 17878812048640033, story media_id 18139512988679568) — agradecimento/feed.jpg (1080x1350), agradecimento/story.jpg (1080x1920), legenda-agradecimento.md
