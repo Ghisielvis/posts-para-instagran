@@ -1,6 +1,6 @@
 # Semana 2026-12-28
 
-AGUARDANDO APROVAÇÃO
+APROVADO - publicar na quarta (30/12/2026 às 18h, Brasília, feed + story)
 
 - Carrossel: post-1/slide-01.jpg a slide-07.jpg + story-1.jpg + legenda-1.md. Reel: roteiro-reel.md.
 - Proposta: publicar quarta 30/12/2026 às 18h (Brasília), feed + story.
