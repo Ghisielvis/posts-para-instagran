@@ -1,6 +1,6 @@
 # Semana 2026-12-28
 
-APROVADO - publicar na quarta (30/12/2026 às 18h, Brasília, feed + story)
+PUBLICADO em 30/12/2026 às 18h (Brasília): carrossel (feed) id 18141422869670972 + story id 18666600544028482
 
 - Carrossel: post-1/slide-01.jpg a slide-07.jpg + story-1.jpg + legenda-1.md. Reel: roteiro-reel.md.
 - Proposta: publicar quarta 30/12/2026 às 18h (Brasília), feed + story.
